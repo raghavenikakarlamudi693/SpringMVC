@@ -1,0 +1,21 @@
+# Eclipse
+.classpath
+.project
+.settings/
+
+# Java
+*.class
+*.jar
+*.war
+*.log
+
+# Maven
+target/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# IntelliJ (if used later)
+.idea/
+*.iml
